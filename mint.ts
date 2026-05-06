@@ -17,7 +17,7 @@ const userWalletSigner = createSignerFromKeypair(umi, userWallet);
 const metadata = {
     name: "Defi Dragon",
     symbol: "$DFD",
-    uri: "https://aqua-panicky-hippopotamus-387.mypinata.cloud/ipfs/QmPR33uTkMnSHeEFfDEWKFJAcsnsavc4n7GPRJmMXs9Dubd6D",
+    uri: "https://aqua-panicky-hippopotamus-387.mypinata.cloud/ipfs/QmPR33uGPRJmMXs9Dubd6D",
 };
 
 const mint = generateSigner(umi);
